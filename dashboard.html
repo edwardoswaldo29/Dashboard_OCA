@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OCA Dashboard — Inicio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/admin-lte/3.2.0/css/adminlte.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+
+<body class="sidebar-mini layout-fixed">
+  <div class="wrapper">
+
+    <!-- NAVBAR -->
+    <nav class="main-header navbar navbar-expand navbar-white navbar-light">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" data-widget="pushmenu" href="#"><i class="fas fa-bars"></i></a></li>
+        <li class="nav-item d-none d-sm-inline-block"><a href="dashboard.html" class="nav-link">Inicio</a></li>
+      </ul>
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="#" id="theme-toggle" title="Cambiar tema">
+            <i class="fas fa-moon" id="theme-icon"></i>
+            <span id="theme-label" class="d-none d-md-inline ml-1">Modo Oscuro</span>
+          </a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link" data-toggle="dropdown" href="#">
+            <i class="far fa-bell"></i>
+            <span class="badge badge-warning navbar-badge" id="notif-badge" style="display:none;"></span>
+          </a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link" data-toggle="dropdown" href="#">
+            <i class="fas fa-user-circle"></i>
+            <span id="navbar-username" class="ml-1 d-none d-sm-inline"></span>
+          </a>
+          <div class="dropdown-menu dropdown-menu-right">
+            <span class="dropdown-item-text"><i class="fas fa-circle text-success mr-1" style="font-size:8px;"></i> En
+              línea</span>
+            <div class="dropdown-divider"></div>
+            <a class="dropdown-item btn-logout" href="#"><i class="fas fa-sign-out-alt mr-2"></i> Cerrar sesión</a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- SIDEBAR -->
+    <aside class="main-sidebar sidebar-dark-primary elevation-4">
+      <a href="dashboard.html" class="brand-link">
+        <img src="https://res.cloudinary.com/deupelffm/image/upload/v1775438616/logo_OCA_bfjdl3.png" alt="OCA Logo"
+          class="brand-image-oca">
+        <span class="brand-text"> Dashboard</span>
+      </a>
+      <div class="sidebar">
+        <div class="user-panel mt-3 pb-3 mb-3 d-flex">
+          <div class="image">
+            <img src="" class="img-circle elevation-2" id="sidebar-avatar" alt="Avatar"
+              style="width:34px;height:34px;object-fit:cover;">
+          </div>
+          <div class="info">
+            <a href="#" class="d-block" id="sidebar-username">Cargando...</a>
+            <small id="sidebar-role" style="color:rgba(255,255,255,.5);font-size:.75rem;"></small>
+          </div>
+        </div>
+        <nav class="mt-2">
+          <ul class="nav nav-pills nav-sidebar flex-column" data-widget="treeview" role="menu">
+            <li class="nav-item"><a href="dashboard.html" class="nav-link active"><i
+                  class="nav-icon fas fa-tachometer-alt"></i>
+                <p>Dashboard</p>
+              </a></li>
+            <li class="nav-header" style="color:rgba(255,255,255,.3);font-size:.7rem;letter-spacing:1px;">CATÁLOGO</li>
+            <li class="nav-item"><a href="software.html" class="nav-link"><i class="nav-icon fas fa-box-open"></i>
+                <p>Software</p>
+              </a></li>
+            <li class="nav-item"><a href="planes.html" class="nav-link"><i class="nav-icon fas fa-layer-group"></i>
+                <p>Planes Web</p>
+              </a></li>
+            <li class="nav-item"><a href="categorias.html" class="nav-link"><i class="nav-icon fas fa-tags"></i>
+                <p>Categorías</p>
+              </a></li>
+            <li class="nav-header" style="color:rgba(255,255,255,.3);font-size:.7rem;letter-spacing:1px;">COMERCIAL</li>
+            <li class="nav-item"><a href="pagos.html" class="nav-link"><i class="nav-icon fas fa-money-bill-wave"></i>
+                <p>Pagos <span class="badge badge-warning right">!</span></p>
+              </a></li>
+            <li class="nav-item"><a href="licencias.html" class="nav-link"><i class="nav-icon fas fa-key"></i>
+                <p>Licencias</p>
+              </a></li>
+            <li class="nav-item"><a href="cupones.html" class="nav-link"><i class="nav-icon fas fa-ticket-alt"></i>
+                <p>Cupones</p>
+              </a></li>
+            <li class="nav-header" style="color:rgba(255,255,255,.3);font-size:.7rem;letter-spacing:1px;">CLIENTES</li>
+            <li class="nav-item"><a href="usuarios.html" class="nav-link"><i class="nav-icon fas fa-users"></i>
+                <p>Usuarios</p>
+              </a></li>
+            <li class="nav-item"><a href="tickets.html" class="nav-link"><i class="nav-icon fas fa-headset"></i>
+                <p>Tickets Soporte</p>
+              </a></li>
+            <li class="nav-item"><a href="leads.html" class="nav-link"><i class="nav-icon fas fa-funnel-dollar"></i>
+                <p>Leads</p>
+              </a></li>
+            <li class="nav-item"><a href="resenas.html" class="nav-link"><i class="nav-icon fas fa-star"></i>
+                <p>Reseñas</p>
+              </a></li>
+            <li class="nav-divider"></li>
+            <li class="nav-item"><a href="#" class="nav-link btn-logout"><i class="nav-icon fas fa-sign-out-alt"></i>
+                <p>Cerrar sesión</p>
+              </a></li>
+          </ul>
+        </nav>
+      </div>
+    </aside>
+
+    <!-- CONTENT -->
+    <div class="content-wrapper">
+      <div class="content-header">
+        <div class="container-fluid">
+          <div class="row mb-2">
+            <div class="col-sm-6">
+              <h1 class="m-0" style="font-weight:700;">Dashboard</h1>
+            </div>
+            <div class="col-sm-6">
+              <ol class="breadcrumb float-sm-right">
+                <li class="breadcrumb-item active">Inicio</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <section class="content">
+        <div class="container-fluid">
+
+          <!-- Tarjetas de resumen -->
+          <div class="row">
+            <div class="col-lg-3 col-6">
+              <div class="info-box">
+                <span class="info-box-icon bg-info elevation-1"><i class="fas fa-dollar-sign"></i></span>
+                <div class="info-box-content">
+                  <span class="info-box-text">Ventas Totales</span>
+                  <span class="info-box-number" id="stat-ventas">—</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-3 col-6">
+              <div class="info-box">
+                <span class="info-box-icon bg-warning elevation-1"><i class="fas fa-hourglass-half"></i></span>
+                <div class="info-box-content">
+                  <span class="info-box-text">Pagos Pendientes</span>
+                  <span class="info-box-number" id="stat-pendientes">—</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-3 col-6">
+              <div class="info-box">
+                <span class="info-box-icon bg-success elevation-1"><i class="fas fa-users"></i></span>
+                <div class="info-box-content">
+                  <span class="info-box-text">Usuarios</span>
+                  <span class="info-box-number" id="stat-usuarios">—</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-3 col-6">
+              <div class="info-box">
+                <span class="info-box-icon bg-danger elevation-1"><i class="fas fa-headset"></i></span>
+                <div class="info-box-content">
+                  <span class="info-box-text">Tickets Abiertos</span>
+                  <span class="info-box-number" id="stat-tickets">—</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Gráficas fila 1 -->
+          <div class="row">
+            <div class="col-md-8">
+              <div class="card">
+                <div class="card-header">
+                  <h3 class="card-title"><i class="fas fa-chart-line mr-2 text-primary"></i>Ingresos Mensuales</h3>
+                </div>
+                <div class="card-body" style="height:280px;">
+                  <canvas id="chart-ventas"></canvas>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card">
+                <div class="card-header">
+                  <h3 class="card-title"><i class="fas fa-chart-pie mr-2 text-success"></i>Por Método de Pago</h3>
+                </div>
+                <div class="card-body" style="height:280px;">
+                  <canvas id="chart-metodo-pago"></canvas>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Gráficas fila 2 -->
+          <div class="row">
+            <div class="col-md-7">
+              <div class="card">
+                <div class="card-header">
+                  <h3 class="card-title"><i class="fas fa-chart-bar mr-2 text-warning"></i>Software más Vendido</h3>
+                </div>
+                <div class="card-body" style="height:260px;">
+                  <canvas id="chart-sw-top"></canvas>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-5">
+              <div class="card">
+                <div class="card-header">
+                  <h3 class="card-title"><i class="fas fa-layer-group mr-2 text-info"></i>Planes Top</h3>
+                </div>
+                <div class="card-body">
+                  <ul class="list-group list-group-flush" id="planes-top-list">
+                    <li class="list-group-item text-muted">Cargando...</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pagos pendientes -->
+          <div class="row">
+            <div class="col-12">
+              <div class="card">
+                <div class="card-header">
+                  <h3 class="card-title"><i class="fas fa-exclamation-triangle text-warning mr-2"></i>Pagos Pendientes
+                    de Revisión</h3>
+                  <div class="card-tools">
+                    <a href="pagos.html" class="btn btn-sm btn-primary">
+                      <i class="fas fa-eye mr-1"></i> Ver todos
+                    </a>
+                  </div>
+                </div>
+                <div class="card-body table-responsive p-0">
+                  <table class="table table-hover table-sm">
+                    <thead>
+                      <tr>
+                        <th>ID</th>
+                        <th>Cliente</th>
+                        <th>Monto</th>
+                        <th>Método</th>
+                        <th>Acción</th>
+                      </tr>
+                    </thead>
+                    <tbody id="pagos-pendientes-tbody">
+                      <tr>
+                        <td colspan="5" class="text-center"><i class="fas fa-spinner fa-spin"></i></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+    </div>
+
+    <footer class="main-footer text-sm">
+      <strong>OCA Software &amp; Servicios Digitales</strong> &copy; 2025 — Dashboard v2.0
+      <div class="float-right d-none d-sm-inline-block">
+        <b>API:</b> <code>oca-api-backend.onrender.com</code>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Scripts CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/4.6.2/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/admin-lte/3.2.0/js/adminlte.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.0/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.all.min.js"></script>
+  <!-- OCA Scripts -->
+  <script src="js/config.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/sidebar.js"></script>
+  <script src="js/dashboard-home.js"></script>
+</body>
+
+</html>

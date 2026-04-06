@@ -1,0 +1,176 @@
+<!--
+  _layout_sidebar.html
+  ─────────────────────────────────────────────
+  REFERENCIA: Sidebar y Navbar compartidos de AdminLTE
+  Este código se COPIA y pega en cada página HTML del dashboard.
+  La sección de <main> y <footer> cambia por página.
+
+  Si en el futuro quieres hacerlo más dinámico, usa:
+  - fetch() para cargar partials HTML
+  - Un bundler como Vite o Webpack
+  - O migrar a un framework como Vue/React
+  ─────────────────────────────────────────────
+-->
+
+<!-- ============================================================ -->
+<!-- NAVBAR SUPERIOR (copiar en cada página) -->
+<!-- ============================================================ -->
+<!--
+<nav class="main-header navbar navbar-expand navbar-white navbar-light">
+  <ul class="navbar-nav">
+    <li class="nav-item">
+      <a class="nav-link" data-widget="pushmenu" href="#"><i class="fas fa-bars"></i></a>
+    </li>
+    <li class="nav-item d-none d-sm-inline-block">
+      <a href="dashboard.html" class="nav-link">OCA Dashboard</a>
+    </li>
+  </ul>
+  <ul class="navbar-nav ml-auto">
+    <li class="nav-item">
+      <a class="nav-link" href="#" id="theme-toggle" title="Cambiar tema">
+        <i class="fas fa-moon" id="theme-icon"></i>
+        <span id="theme-label" class="d-none d-sm-inline ml-1">Modo Oscuro</span>
+      </a>
+    </li>
+    <li class="nav-item dropdown">
+      <a class="nav-link" data-toggle="dropdown" href="#">
+        <i class="far fa-bell"></i>
+        <span class="badge badge-warning navbar-badge" id="notif-badge" style="display:none;"></span>
+      </a>
+    </li>
+    <li class="nav-item dropdown">
+      <a class="nav-link" data-toggle="dropdown" href="#">
+        <i class="fas fa-user-circle"></i>
+        <span id="navbar-username" class="ml-1 d-none d-sm-inline"></span>
+      </a>
+      <div class="dropdown-menu dropdown-menu-right">
+        <a class="dropdown-item" href="#"><i class="fas fa-user mr-2"></i> Mi perfil</a>
+        <div class="dropdown-divider"></div>
+        <a class="dropdown-item btn-logout" href="#"><i class="fas fa-sign-out-alt mr-2"></i> Cerrar sesión</a>
+      </div>
+    </li>
+  </ul>
+</nav>
+-->
+
+<!-- ============================================================ -->
+<!-- SIDEBAR (copiar en cada página) -->
+<!-- ============================================================ -->
+<!--
+<aside class="main-sidebar sidebar-dark-primary elevation-4">
+  <a href="dashboard.html" class="brand-link">
+    <i class="fas fa-code brand-image" style="font-size:20px;color:#fff;margin:8px 12px 8px 4px;"></i>
+    <span class="brand-text">OCA Dashboard</span>
+  </a>
+
+  <div class="sidebar">
+    <div class="user-panel mt-3 pb-3 mb-3 d-flex">
+      <div class="image">
+        <img src="" class="img-circle elevation-2" id="sidebar-avatar" alt="Avatar" style="width:34px;height:34px;object-fit:cover;">
+      </div>
+      <div class="info">
+        <a href="#" class="d-block" id="sidebar-username">Cargando...</a>
+        <small class="text-muted" id="sidebar-role"></small>
+      </div>
+    </div>
+
+    <nav class="mt-2">
+      <ul class="nav nav-pills nav-sidebar flex-column" data-widget="treeview" role="menu">
+
+        <li class="nav-item">
+          <a href="dashboard.html" class="nav-link">
+            <i class="nav-icon fas fa-tachometer-alt"></i>
+            <p>Dashboard</p>
+          </a>
+        </li>
+
+        <li class="nav-header text-xs" style="color:rgba(255,255,255,.35);letter-spacing:1px;">CATÁLOGO</li>
+
+        <li class="nav-item">
+          <a href="software.html" class="nav-link">
+            <i class="nav-icon fas fa-box-open"></i>
+            <p>Software</p>
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a href="planes.html" class="nav-link">
+            <i class="nav-icon fas fa-layer-group"></i>
+            <p>Planes Web</p>
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a href="categorias.html" class="nav-link">
+            <i class="nav-icon fas fa-tags"></i>
+            <p>Categorías</p>
+          </a>
+        </li>
+
+        <li class="nav-header text-xs" style="color:rgba(255,255,255,.35);letter-spacing:1px;">COMERCIAL</li>
+
+        <li class="nav-item">
+          <a href="pagos.html" class="nav-link">
+            <i class="nav-icon fas fa-money-bill-wave"></i>
+            <p>Pagos <span class="badge badge-warning right">⚠</span></p>
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a href="licencias.html" class="nav-link">
+            <i class="nav-icon fas fa-key"></i>
+            <p>Licencias</p>
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a href="cupones.html" class="nav-link">
+            <i class="nav-icon fas fa-ticket-alt"></i>
+            <p>Cupones</p>
+          </a>
+        </li>
+
+        <li class="nav-header text-xs" style="color:rgba(255,255,255,.35);letter-spacing:1px;">CLIENTES</li>
+
+        <li class="nav-item">
+          <a href="usuarios.html" class="nav-link">
+            <i class="nav-icon fas fa-users"></i>
+            <p>Usuarios</p>
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a href="tickets.html" class="nav-link">
+            <i class="nav-icon fas fa-headset"></i>
+            <p>Tickets</p>
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a href="leads.html" class="nav-link">
+            <i class="nav-icon fas fa-funnel-dollar"></i>
+            <p>Leads</p>
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a href="resenas.html" class="nav-link">
+            <i class="nav-icon fas fa-star"></i>
+            <p>Reseñas</p>
+          </a>
+        </li>
+
+        <li class="nav-divider"></li>
+
+        <li class="nav-item">
+          <a href="#" class="nav-link btn-logout">
+            <i class="nav-icon fas fa-sign-out-alt"></i>
+            <p>Cerrar sesión</p>
+          </a>
+        </li>
+
+      </ul>
+    </nav>
+  </div>
+</aside>
+-->

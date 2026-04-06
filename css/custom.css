@@ -1,0 +1,490 @@
+/**
+ * custom.css
+ * ─────────────────────────────────────────────
+ * Estilos personalizados del Dashboard OCA
+ * Complementa AdminLTE sin reemplazarlo
+ * ─────────────────────────────────────────────
+ */
+
+/* ── Fuentes ─────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  --oca-blue:      #0d6efd;
+  --oca-blue-dark: #0a58ca;
+  --oca-accent:    #00c2ff;
+  --oca-green:     #20c997;
+  --oca-sidebar:   #1a1d2e;
+  --oca-sidebar-hover: #252840;
+  --radius:        10px;
+  --transition:    .2s ease;
+}
+
+body, .content-wrapper, h1, h2, h3, h4, h5, label, .nav-link, .btn {
+  font-family: 'Sora', sans-serif !important;
+}
+
+code, .badge {
+  font-family: 'JetBrains Mono', monospace !important;
+}
+
+/* ── Sidebar OCA ─────────────────────────────── */
+.main-sidebar {
+  background: var(--oca-sidebar) !important;
+  box-shadow: 2px 0 20px rgba(0,0,0,.3);
+}
+
+.main-sidebar .brand-link {
+  background: linear-gradient(135deg, var(--oca-blue), var(--oca-accent));
+  border-bottom: none !important;
+  padding: 14px 16px;
+}
+
+.main-sidebar .brand-text {
+  color: #fff !important;
+  font-weight: 700 !important;
+  font-size: 1.1rem;
+  letter-spacing: .5px;
+}
+
+.main-sidebar .nav-sidebar .nav-link {
+  border-radius: var(--radius);
+  margin: 2px 8px;
+  color: rgba(255,255,255,.75) !important;
+  transition: var(--transition);
+  font-size: .86rem;
+  font-weight: 500;
+}
+
+.main-sidebar .nav-sidebar .nav-link:hover,
+.main-sidebar .nav-sidebar .nav-link.active {
+  background: var(--oca-sidebar-hover) !important;
+  color: #fff !important;
+  border-left: 3px solid var(--oca-accent);
+}
+
+.main-sidebar .nav-sidebar .nav-link i {
+  color: var(--oca-accent);
+  width: 20px;
+  text-align: center;
+}
+
+.user-panel .info a {
+  color: rgba(255,255,255,.85) !important;
+  font-weight: 600;
+}
+
+/* ── Navbar ──────────────────────────────────── */
+.main-header.navbar {
+  background: #fff;
+  box-shadow: 0 2px 12px rgba(0,0,0,.06);
+  border-bottom: 1px solid rgba(0,0,0,.06);
+}
+
+.dark-mode .main-header.navbar {
+  background: #1e2131 !important;
+  border-color: rgba(255,255,255,.06);
+}
+
+/* Forzar que los iconos y textos sean blancos en modo oscuro */
+.dark-mode .main-header.navbar .nav-link,
+.dark-mode .main-header.navbar .navbar-nav .nav-link i,
+.dark-mode .main-header.navbar #theme-label,
+.dark-mode .main-header.navbar #navbar-username {
+  color: rgba(255, 255, 255, 0.9) !important; /* Blanco casi puro */
+}
+
+/* Efecto hover en modo oscuro para que se note al pasar el mouse */
+.dark-mode .main-header.navbar .nav-link:hover {
+  color: var(--oca-accent) !important; /* Brilla con tu color cian */
+}
+
+/* ── Tarjetas de estadísticas ────────────────── */
+.info-box {
+  border-radius: var(--radius) !important;
+  box-shadow: 0 2px 12px rgba(0,0,0,.07) !important;
+  border: none !important;
+  transition: transform var(--transition), box-shadow var(--transition);
+  overflow: hidden;
+}
+
+.info-box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 24px rgba(0,0,0,.12) !important;
+}
+
+.info-box-icon {
+  border-radius: var(--radius) 0 0 var(--radius) !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ── Cards ────────────────────────────────────── */
+.card {
+  border-radius: var(--radius) !important;
+  box-shadow: 0 2px 12px rgba(0,0,0,.06) !important;
+  border: none !important;
+}
+
+.card-header {
+  border-radius: var(--radius) var(--radius) 0 0 !important;
+  font-weight: 600;
+  font-size: .9rem;
+}
+
+/* ── Botones ──────────────────────────────────── */
+.btn {
+  border-radius: 7px !important;
+  font-weight: 500;
+  font-size: .84rem;
+  transition: var(--transition) !important;
+}
+
+.btn-primary {
+  background: var(--oca-blue) !important;
+  border-color: var(--oca-blue) !important;
+}
+
+.btn-primary:hover {
+  background: var(--oca-blue-dark) !important;
+  transform: translateY(-1px);
+}
+
+/* ── Tablas ───────────────────────────────────── */
+.table thead th {
+  font-size: .78rem;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+  font-weight: 700;
+  color: #6c757d;
+  border-top: none;
+}
+
+.table tbody tr {
+  transition: background var(--transition);
+}
+
+.table-hover tbody tr:hover {
+  background: rgba(13,110,253,.04);
+}
+
+/* ── Badges extras ────────────────────────────── */
+.badge-purple { background: #6f42c1 !important; color: #fff; }
+.badge-teal   { background: #20c997 !important; color: #fff; }
+
+/* ── Modo oscuro extras ───────────────────────── */
+.dark-mode .card,
+.dark-mode .info-box {
+  background: #252840 !important;
+  color: #ddd !important;
+}
+
+.dark-mode .table {
+  color: #ccc;
+}
+
+.dark-mode .table-hover tbody tr:hover {
+  background: rgba(255,255,255,.04);
+}
+
+.dark-mode .content-wrapper {
+  background: #1a1d2e !important;
+}
+
+.dark-mode .modal-content {
+  background: #252840;
+  color: #ddd;
+}
+
+.dark-mode .modal-header,
+.dark-mode .modal-footer {
+  border-color: rgba(255,255,255,.1);
+}
+
+.dark-mode .form-control,
+.dark-mode .custom-select {
+  background: #1a1d2e;
+  border-color: rgba(255,255,255,.1);
+  color: #ddd;
+}
+
+.dark-mode .form-control:focus {
+  background: #1a1d2e;
+  color: #fff;
+  border-color: var(--oca-accent);
+}
+
+/* ── Login page ───────────────────────────────── */
+.oca-login-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0f1224 0%, #1a2040 50%, #0d1b35 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.oca-login-wrapper::before {
+  content: '';
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(0,194,255,.12) 0%, transparent 70%);
+  top: -100px;
+  right: -100px;
+  border-radius: 50%;
+}
+
+.oca-login-wrapper::after {
+  content: '';
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(13,110,253,.1) 0%, transparent 70%);
+  bottom: -100px;
+  left: -50px;
+  border-radius: 50%;
+}
+
+.oca-login-card {
+  background: rgba(255,255,255,.04);
+  border: 1px solid rgba(255,255,255,.08);
+  backdrop-filter: blur(20px);
+  border-radius: 20px;
+  padding: 48px 40px;
+  width: 100%;
+  max-width: 420px;
+  position: relative;
+  z-index: 1;
+}
+
+.oca-login-logo {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.oca-login-logo .logo-icon {
+  width: 64px;
+  height: 64px;
+  background: linear-gradient(135deg, var(--oca-blue), var(--oca-accent));
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+  font-size: 28px;
+  color: #fff;
+  box-shadow: 0 8px 32px rgba(13,110,253,.4);
+}
+
+.oca-login-logo h4 {
+  color: #fff;
+  font-weight: 700;
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.oca-login-logo p {
+  color: rgba(255,255,255,.5);
+  font-size: .85rem;
+  margin: 4px 0 0;
+}
+
+.oca-login-card .form-control {
+  background: rgba(255,255,255,.06) !important;
+  border: 1px solid rgba(255,255,255,.1) !important;
+  color: #fff !important;
+  border-radius: 10px !important;
+  height: 46px;
+  font-size: .9rem;
+  transition: border-color .2s;
+}
+
+.oca-login-card .form-control:focus {
+  border-color: var(--oca-accent) !important;
+  box-shadow: 0 0 0 3px rgba(0,194,255,.15) !important;
+  background: rgba(255,255,255,.08) !important;
+}
+
+.oca-login-card .form-control::placeholder { color: rgba(255,255,255,.3); }
+
+.oca-login-card label {
+  color: rgba(255,255,255,.7);
+  font-size: .82rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+}
+
+.oca-login-card .btn-login {
+  background: linear-gradient(135deg, var(--oca-blue), var(--oca-accent));
+  border: none;
+  border-radius: 10px !important;
+  height: 46px;
+  font-weight: 700;
+  font-size: .95rem;
+  letter-spacing: .3px;
+  transition: opacity .2s, transform .2s;
+  width: 100%;
+  color: #fff;
+}
+
+.oca-login-card .btn-login:hover {
+  opacity: .9;
+  transform: translateY(-1px);
+}
+
+#login-error {
+  display: none;
+  background: rgba(220,53,69,.15);
+  border: 1px solid rgba(220,53,69,.3);
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: #ff6b6b;
+  font-size: .85rem;
+  margin-bottom: 16px;
+}
+
+/* ── Animaciones ──────────────────────────────── */
+@keyframes slideInRight {
+  from { transform: translateX(100px); opacity: 0; }
+  to   { transform: translateX(0);     opacity: 1; }
+}
+
+@keyframes shake {
+  0%,100% { transform: translateX(0); }
+  20%,60% { transform: translateX(-6px); }
+  40%,80% { transform: translateX(6px); }
+}
+
+/* ── Comprobante de pago ──────────────────────── */
+#det-pago-comprobante {
+  max-width: 100%;
+  border-radius: var(--radius);
+  border: 2px solid rgba(0,0,0,.1);
+  cursor: zoom-in;
+  transition: transform .2s;
+}
+
+#det-pago-comprobante:hover { transform: scale(1.02); }
+
+/* ── Responsive helpers ───────────────────────── */
+.text-xs { font-size: .75rem; }
+.bg-warning-light { background: rgba(255,193,7,.08); }
+.text-decoration-line-through { text-decoration: line-through; }
+
+/* ── Ajustes Específicos del Formulario de Login ── */
+
+.oca-login-card .form-group {
+  margin-bottom: 22px; /* Espacio generoso entre campos */
+  display: block; /* Volvemos al flujo normal de bloque */
+}
+
+.oca-login-card label {
+  display: block;
+  margin-bottom: 12px; /* Separación clara entre label e input */
+  color: rgba(255,255,255,0.8);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding-left: 2px; /* Pequeño ajuste para alinear con el borde del input */
+}
+
+.oca-login-card .form-control {
+  width: 100% !important; /* Ocupa todo el ancho disponible del contenedor */
+  padding: 0 15px !important;
+  display: block;
+  transition: all 0.3s ease;
+}
+
+/* Contenedor del password para posicionar el ojo correctamente */
+.oca-login-card .password-container {
+  position: relative;
+  width: 100%;
+}
+
+.oca-login-card .toggle-pass-btn {
+  position: absolute;
+  right: 15px; /* Pegado a la derecha del input */
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: rgba(255,255,255,0.4);
+  cursor: pointer;
+  z-index: 10;
+}
+
+.oca-login-card .btn-login {
+  width: 100%; /* Botón de ancho completo */
+  margin-top: 10px;
+  box-shadow: 0 4px 15px rgba(13, 110, 253, 0.3);
+}
+
+.oca-login-card .btn-login:active {
+  transform: scale(0.98);
+}
+
+/* ── Estilo para el nuevo Logo de Imagen ── */
+.logo-img-frontend {
+  width: 100%;           /* Se adapta al ancho del card */
+  max-width: 220px;      /* Tamaño ideal para que se vea elegante */
+  height: auto;          /* Mantiene la proporción */
+  margin: 0 auto 20px;   /* Centrado y con espacio abajo */
+  display: block;
+  filter: drop-shadow(0 5px 15px rgba(0, 194, 255, 0.2)); /* Un brillo sutil azul */
+  transition: transform 0.3s ease;
+}
+
+.logo-img-frontend:hover {
+  transform: scale(1.05); /* Efecto de zoom suave al pasar el mouse */
+}
+
+/* Opcional: Si quieres que el H4 y el P tengan un poco más de aire */
+.oca-login-logo h4 {
+  margin-top: 10px;
+  letter-spacing: 1px;
+}
+
+/* ── Estilo del Logo en el Sidebar (Ajustado para Resaltar) ── */
+.brand-link {
+  display: flex !important;
+  align-items: center;
+  padding: 12px 15px !important;
+  /* Aseguramos que el fondo no sea tan oscuro si lo prefieres, 
+     pero los filtros harán el trabajo pesado */
+}
+
+.brand-image-oca {
+  width: 38px;               /* Lo subimos un poquito para que destaque */
+  height: auto;
+  margin-right: 12px;
+  margin-left: 5px;
+  
+  /* MÁGIA CSS: 
+     1. brightness(2): Duplica la luz de la imagen.
+     2. contrast(1.2): Hace los colores más vivos.
+     3. drop-shadow: Crea un contorno oscuro para que no se mezcle con el azul del fondo.
+  */
+  filter: brightness(2.5) contrast(1.1) drop-shadow(0 0 5px rgba(0,0,0,0.5));
+  
+  transition: all 0.3s ease;
+}
+
+.brand-link:hover .brand-image-oca {
+  transform: scale(1.1);
+  /* Al pasar el mouse, brilla aún más */
+  filter: brightness(3) drop-shadow(0 0 8px rgba(0,194,255,0.6));
+}
+
+/* Ajuste del texto al lado del logo */
+.brand-text {
+  font-size: 0.95rem !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  color: #ffffff !important;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.2); /* Para que el texto también resalte */
+}
