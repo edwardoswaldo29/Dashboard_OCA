@@ -1,150 +1,275 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>OCA Dashboard — Leads</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/admin-lte/3.2.0/css/adminlte.min.css">
   <link rel="stylesheet" href="css/custom.css">
 </head>
+
 <body class="sidebar-mini layout-fixed">
-<div class="wrapper">
-  <nav class="main-header navbar navbar-expand navbar-white navbar-light">
-    <ul class="navbar-nav"><li class="nav-item"><a class="nav-link" data-widget="pushmenu" href="#"><i class="fas fa-bars"></i></a></li></ul>
-    <ul class="navbar-nav ml-auto">
-      <li class="nav-item"><a class="nav-link" href="#" id="theme-toggle"><i class="fas fa-moon" id="theme-icon"></i><span id="theme-label" class="d-none d-md-inline ml-1">Modo Oscuro</span></a></li>
-      <li class="nav-item dropdown"><a class="nav-link" data-toggle="dropdown" href="#"><i class="fas fa-user-circle"></i><span id="navbar-username" class="ml-1 d-none d-sm-inline"></span></a><div class="dropdown-menu dropdown-menu-right"><a class="dropdown-item btn-logout" href="#"><i class="fas fa-sign-out-alt mr-2"></i>Cerrar sesión</a></div></li>
-    </ul>
-  </nav>
-  <aside class="main-sidebar sidebar-dark-primary elevation-4">
-    <a href="dashboard.html" class="brand-link"><i class="fas fa-code" style="font-size:20px;color:#fff;margin:8px 12px 8px 8px;"></i><span class="brand-text">OCA Dashboard</span></a>
-    <div class="sidebar">
-      <div class="user-panel mt-3 pb-3 mb-3 d-flex"><div class="image"><img src="" class="img-circle elevation-2" id="sidebar-avatar" alt="" style="width:34px;height:34px;object-fit:cover;"></div><div class="info"><a href="#" class="d-block" id="sidebar-username"></a><small id="sidebar-role" style="color:rgba(255,255,255,.5);font-size:.75rem;"></small></div></div>
-      <nav class="mt-2"><ul class="nav nav-pills nav-sidebar flex-column" data-widget="treeview" role="menu">
-        <li class="nav-item"><a href="dashboard.html" class="nav-link"><i class="nav-icon fas fa-tachometer-alt"></i><p>Dashboard</p></a></li>
-        <li class="nav-header" style="color:rgba(255,255,255,.3);font-size:.7rem;letter-spacing:1px;">CATÁLOGO</li>
-        <li class="nav-item"><a href="software.html" class="nav-link"><i class="nav-icon fas fa-box-open"></i><p>Software</p></a></li>
-        <li class="nav-item"><a href="planes.html" class="nav-link"><i class="nav-icon fas fa-layer-group"></i><p>Planes Web</p></a></li>
-        <li class="nav-item"><a href="categorias.html" class="nav-link"><i class="nav-icon fas fa-tags"></i><p>Categorías</p></a></li>
-        <li class="nav-header" style="color:rgba(255,255,255,.3);font-size:.7rem;letter-spacing:1px;">COMERCIAL</li>
-        <li class="nav-item"><a href="pagos.html" class="nav-link"><i class="nav-icon fas fa-money-bill-wave"></i><p>Pagos</p></a></li>
-        <li class="nav-item"><a href="licencias.html" class="nav-link"><i class="nav-icon fas fa-key"></i><p>Licencias</p></a></li>
-        <li class="nav-item"><a href="cupones.html" class="nav-link"><i class="nav-icon fas fa-ticket-alt"></i><p>Cupones</p></a></li>
-        <li class="nav-header" style="color:rgba(255,255,255,.3);font-size:.7rem;letter-spacing:1px;">CLIENTES</li>
-        <li class="nav-item"><a href="usuarios.html" class="nav-link"><i class="nav-icon fas fa-users"></i><p>Usuarios</p></a></li>
-        <li class="nav-item"><a href="tickets.html" class="nav-link"><i class="nav-icon fas fa-headset"></i><p>Tickets</p></a></li>
-        <li class="nav-item"><a href="leads.html" class="nav-link active"><i class="nav-icon fas fa-funnel-dollar"></i><p>Leads</p></a></li>
-        <li class="nav-item"><a href="resenas.html" class="nav-link"><i class="nav-icon fas fa-star"></i><p>Reseñas</p></a></li>
-        <li class="nav-divider"></li>
-        <li class="nav-item"><a href="#" class="nav-link btn-logout"><i class="nav-icon fas fa-sign-out-alt"></i><p>Cerrar sesión</p></a></li>
-      </ul></nav>
+  <div class="wrapper">
+    <nav class="main-header navbar navbar-expand navbar-white navbar-light">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" data-widget="pushmenu" href="#"><i class="fas fa-bars"></i></a></li>
+      </ul>
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item"><a class="nav-link" href="#" id="theme-toggle"><i class="fas fa-moon"
+              id="theme-icon"></i><span id="theme-label" class="d-none d-md-inline ml-1">Modo Oscuro</span></a></li>
+        <li class="nav-item dropdown"><a class="nav-link" data-toggle="dropdown" href="#"><i
+              class="fas fa-user-circle"></i><span id="navbar-username" class="ml-1 d-none d-sm-inline"></span></a>
+          <div class="dropdown-menu dropdown-menu-right"><a class="dropdown-item btn-logout" href="#"><i
+                class="fas fa-sign-out-alt mr-2"></i>Cerrar sesión</a></div>
+        </li>
+      </ul>
+    </nav>
+    <aside class="main-sidebar sidebar-dark-primary elevation-4">
+      <a href="dashboard.html" class="brand-link">
+        <img src="https://res.cloudinary.com/deupelffm/image/upload/v1775438616/logo_OCA_bfjdl3.png" alt="OCA Logo"
+          class="brand-image-oca">
+        <span class="brand-text"> Dashboard</span>
+      </a>
+      <div class="sidebar">
+        <div class="user-panel mt-3 pb-3 mb-3 d-flex">
+          <div class="image"><img src="" class="img-circle elevation-2" id="sidebar-avatar" alt=""
+              style="width:34px;height:34px;object-fit:cover;"></div>
+          <div class="info"><a href="#" class="d-block" id="sidebar-username"></a><small id="sidebar-role"
+              style="color:rgba(255,255,255,.5);font-size:.75rem;"></small></div>
+        </div>
+        <nav class="mt-2">
+          <ul class="nav nav-pills nav-sidebar flex-column" data-widget="treeview" role="menu">
+            <li class="nav-item"><a href="dashboard.html" class="nav-link"><i
+                  class="nav-icon fas fa-tachometer-alt"></i>
+                <p>Dashboard</p>
+              </a></li>
+            <li class="nav-header" style="color:rgba(255,255,255,.3);font-size:.7rem;letter-spacing:1px;">CATÁLOGO</li>
+            <li class="nav-item"><a href="software.html" class="nav-link"><i class="nav-icon fas fa-box-open"></i>
+                <p>Software</p>
+              </a></li>
+            <li class="nav-item"><a href="planes.html" class="nav-link"><i class="nav-icon fas fa-layer-group"></i>
+                <p>Planes Web</p>
+              </a></li>
+            <li class="nav-item"><a href="categorias.html" class="nav-link"><i class="nav-icon fas fa-tags"></i>
+                <p>Categorías</p>
+              </a></li>
+            <li class="nav-header" style="color:rgba(255,255,255,.3);font-size:.7rem;letter-spacing:1px;">COMERCIAL</li>
+            <li class="nav-item"><a href="pagos.html" class="nav-link"><i class="nav-icon fas fa-money-bill-wave"></i>
+                <p>Pagos</p>
+              </a></li>
+            <li class="nav-item"><a href="licencias.html" class="nav-link"><i class="nav-icon fas fa-key"></i>
+                <p>Licencias</p>
+              </a></li>
+            <li class="nav-item"><a href="cupones.html" class="nav-link"><i class="nav-icon fas fa-ticket-alt"></i>
+                <p>Cupones</p>
+              </a></li>
+            <li class="nav-header" style="color:rgba(255,255,255,.3);font-size:.7rem;letter-spacing:1px;">CLIENTES</li>
+            <li class="nav-item"><a href="usuarios.html" class="nav-link"><i class="nav-icon fas fa-users"></i>
+                <p>Usuarios</p>
+              </a></li>
+            <li class="nav-item"><a href="tickets.html" class="nav-link"><i class="nav-icon fas fa-headset"></i>
+                <p>Tickets</p>
+              </a></li>
+            <li class="nav-item"><a href="leads.html" class="nav-link active"><i
+                  class="nav-icon fas fa-funnel-dollar"></i>
+                <p>Leads</p>
+              </a></li>
+            <li class="nav-item"><a href="resenas.html" class="nav-link"><i class="nav-icon fas fa-star"></i>
+                <p>Reseñas</p>
+              </a></li>
+            <li class="nav-divider"></li>
+            <li class="nav-item"><a href="#" class="nav-link btn-logout"><i class="nav-icon fas fa-sign-out-alt"></i>
+                <p>Cerrar sesión</p>
+              </a></li>
+          </ul>
+        </nav>
+      </div>
+    </aside>
+
+    <div class="content-wrapper">
+      <div class="content-header">
+        <div class="container-fluid">
+          <div class="row mb-2">
+            <div class="col-sm-6">
+              <h1 class="m-0" style="font-weight:700;"><i class="fas fa-funnel-dollar text-success mr-2"></i>Gestión de
+                Leads</h1>
+            </div>
+            <div class="col-sm-6">
+              <ol class="breadcrumb float-sm-right">
+                <li class="breadcrumb-item"><a href="dashboard.html">Inicio</a></li>
+                <li class="breadcrumb-item active">Leads</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <section class="content">
+        <div class="container-fluid">
+          <!-- Kanban visual de estados -->
+          <div class="row mb-3">
+            <div class="col">
+              <div class="info-box bg-primary"><span class="info-box-icon"><i class="fas fa-star"></i></span>
+                <div class="info-box-content"><span class="info-box-text">Nuevos</span><span class="info-box-number"
+                    id="count-nuevo">—</span></div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="info-box bg-info"><span class="info-box-icon"><i class="fas fa-phone"></i></span>
+                <div class="info-box-content"><span class="info-box-text">Contactados</span><span
+                    class="info-box-number" id="count-contactado">—</span></div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="info-box bg-warning"><span class="info-box-icon"><i class="fas fa-search"></i></span>
+                <div class="info-box-content"><span class="info-box-text">Calificados</span><span
+                    class="info-box-number" id="count-calificado">—</span></div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="info-box bg-success"><span class="info-box-icon"><i class="fas fa-check"></i></span>
+                <div class="info-box-content"><span class="info-box-text">Convertidos</span><span
+                    class="info-box-number" id="count-convertido">—</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header"><span><i class="fas fa-filter mr-1"></i> Filtrar por Estado</span></div>
+            <div class="card-body">
+              <form class="form-inline" style="gap:10px;">
+                <select id="filtro-lead-estado" class="form-control form-control-sm">
+                  <option value="">— Todos —</option>
+                  <option value="Nuevo">Nuevo</option>
+                  <option value="Contactado">Contactado</option>
+                  <option value="Calificado">Calificado</option>
+                  <option value="Convertido">Convertido</option>
+                  <option value="Descartado">Descartado</option>
+                </select>
+                <button type="button" id="btn-filtrar-leads" class="btn btn-sm btn-primary"><i
+                    class="fas fa-search"></i> Filtrar</button>
+              </form>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h3 class="card-title"><i class="fas fa-list mr-1"></i> Listado de Leads</h3>
+            </div>
+            <div class="card-body table-responsive p-0">
+              <table class="table table-hover table-sm">
+                <thead>
+                  <tr>
+                    <th>ID</th>
+                    <th>Nombre</th>
+                    <th>Email</th>
+                    <th>Teléfono</th>
+                    <th>Estado</th>
+                    <th>Acción</th>
+                  </tr>
+                </thead>
+                <tbody id="leads-tbody">
+                  <tr>
+                    <td colspan="6" class="text-center"><i class="fas fa-spinner fa-spin"></i></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
     </div>
-  </aside>
 
-  <div class="content-wrapper">
-    <div class="content-header"><div class="container-fluid"><div class="row mb-2">
-      <div class="col-sm-6"><h1 class="m-0" style="font-weight:700;"><i class="fas fa-funnel-dollar text-success mr-2"></i>Gestión de Leads</h1></div>
-      <div class="col-sm-6"><ol class="breadcrumb float-sm-right"><li class="breadcrumb-item"><a href="dashboard.html">Inicio</a></li><li class="breadcrumb-item active">Leads</li></ol></div>
-    </div></div></div>
-
-    <section class="content"><div class="container-fluid">
-      <!-- Kanban visual de estados -->
-      <div class="row mb-3">
-        <div class="col"><div class="info-box bg-primary"><span class="info-box-icon"><i class="fas fa-star"></i></span><div class="info-box-content"><span class="info-box-text">Nuevos</span><span class="info-box-number" id="count-nuevo">—</span></div></div></div>
-        <div class="col"><div class="info-box bg-info"><span class="info-box-icon"><i class="fas fa-phone"></i></span><div class="info-box-content"><span class="info-box-text">Contactados</span><span class="info-box-number" id="count-contactado">—</span></div></div></div>
-        <div class="col"><div class="info-box bg-warning"><span class="info-box-icon"><i class="fas fa-search"></i></span><div class="info-box-content"><span class="info-box-text">Calificados</span><span class="info-box-number" id="count-calificado">—</span></div></div></div>
-        <div class="col"><div class="info-box bg-success"><span class="info-box-icon"><i class="fas fa-check"></i></span><div class="info-box-content"><span class="info-box-text">Convertidos</span><span class="info-box-number" id="count-convertido">—</span></div></div></div>
-      </div>
-
-      <div class="card">
-        <div class="card-header"><span><i class="fas fa-filter mr-1"></i> Filtrar por Estado</span></div>
-        <div class="card-body">
-          <form class="form-inline" style="gap:10px;">
-            <select id="filtro-lead-estado" class="form-control form-control-sm">
-              <option value="">— Todos —</option>
-              <option value="Nuevo">Nuevo</option>
-              <option value="Contactado">Contactado</option>
-              <option value="Calificado">Calificado</option>
-              <option value="Convertido">Convertido</option>
-              <option value="Descartado">Descartado</option>
-            </select>
-            <button type="button" id="btn-filtrar-leads" class="btn btn-sm btn-primary"><i class="fas fa-search"></i> Filtrar</button>
-          </form>
+    <!-- MODAL: Detalle Lead -->
+    <div class="modal fade" id="modal-detalle-lead" tabindex="-1">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header bg-success text-white">
+            <h5 class="modal-title"><i class="fas fa-user-tie mr-2"></i>Detalle del Lead</h5><button type="button"
+              class="close text-white" data-dismiss="modal"><span>&times;</span></button>
+          </div>
+          <div class="modal-body">
+            <table class="table table-sm table-borderless">
+              <tr>
+                <th>Nombre:</th>
+                <td id="det-lead-nombre"></td>
+              </tr>
+              <tr>
+                <th>Email:</th>
+                <td id="det-lead-email"></td>
+              </tr>
+              <tr>
+                <th>Teléfono:</th>
+                <td id="det-lead-telefono"></td>
+              </tr>
+              <tr>
+                <th>Empresa:</th>
+                <td id="det-lead-empresa"></td>
+              </tr>
+              <tr>
+                <th>Interés:</th>
+                <td id="det-lead-interes"></td>
+              </tr>
+              <tr>
+                <th>Estado:</th>
+                <td id="det-lead-estado"></td>
+              </tr>
+              <tr>
+                <th>Primer Contacto:</th>
+                <td id="det-lead-fecha"></td>
+              </tr>
+            </table>
+            <div class="bg-light p-2 rounded mt-2">
+              <strong class="text-sm">Mensaje:</strong>
+              <p id="det-lead-mensaje" class="mb-0 text-sm mt-1"></p>
+            </div>
+            <hr>
+            <div class="form-group">
+              <label><i class="fas fa-exchange-alt mr-1"></i> Cambiar Estado</label>
+              <select id="lead-nuevo-estado" class="form-control form-control-sm">
+                <option value="Nuevo">Nuevo</option>
+                <option value="Contactado">Contactado</option>
+                <option value="Calificado">Calificado</option>
+                <option value="Convertido">Convertido</option>
+                <option value="Descartado">Descartado</option>
+              </select>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button id="btn-guardar-lead-estado" class="btn btn-success btn-sm"><i class="fas fa-save mr-1"></i>Guardar
+              Estado</button>
+            <button type="button" class="btn btn-sm btn-light" data-dismiss="modal">Cerrar</button>
+          </div>
         </div>
       </div>
+    </div>
 
-      <div class="card">
-        <div class="card-header"><h3 class="card-title"><i class="fas fa-list mr-1"></i> Listado de Leads</h3></div>
-        <div class="card-body table-responsive p-0">
-          <table class="table table-hover table-sm">
-            <thead><tr><th>ID</th><th>Nombre</th><th>Email</th><th>Teléfono</th><th>Estado</th><th>Acción</th></tr></thead>
-            <tbody id="leads-tbody"><tr><td colspan="6" class="text-center"><i class="fas fa-spinner fa-spin"></i></td></tr></tbody>
-          </table>
-        </div>
-      </div>
-    </div></section>
+    <footer class="main-footer text-sm"><strong>OCA</strong> &copy; 2025</footer>
   </div>
 
-  <!-- MODAL: Detalle Lead -->
-  <div class="modal fade" id="modal-detalle-lead" tabindex="-1">
-    <div class="modal-dialog"><div class="modal-content">
-      <div class="modal-header bg-success text-white"><h5 class="modal-title"><i class="fas fa-user-tie mr-2"></i>Detalle del Lead</h5><button type="button" class="close text-white" data-dismiss="modal"><span>&times;</span></button></div>
-      <div class="modal-body">
-        <table class="table table-sm table-borderless">
-          <tr><th>Nombre:</th><td id="det-lead-nombre"></td></tr>
-          <tr><th>Email:</th><td id="det-lead-email"></td></tr>
-          <tr><th>Teléfono:</th><td id="det-lead-telefono"></td></tr>
-          <tr><th>Empresa:</th><td id="det-lead-empresa"></td></tr>
-          <tr><th>Interés:</th><td id="det-lead-interes"></td></tr>
-          <tr><th>Estado:</th><td id="det-lead-estado"></td></tr>
-          <tr><th>Primer Contacto:</th><td id="det-lead-fecha"></td></tr>
-        </table>
-        <div class="bg-light p-2 rounded mt-2">
-          <strong class="text-sm">Mensaje:</strong>
-          <p id="det-lead-mensaje" class="mb-0 text-sm mt-1"></p>
-        </div>
-        <hr>
-        <div class="form-group">
-          <label><i class="fas fa-exchange-alt mr-1"></i> Cambiar Estado</label>
-          <select id="lead-nuevo-estado" class="form-control form-control-sm">
-            <option value="Nuevo">Nuevo</option>
-            <option value="Contactado">Contactado</option>
-            <option value="Calificado">Calificado</option>
-            <option value="Convertido">Convertido</option>
-            <option value="Descartado">Descartado</option>
-          </select>
-        </div>
-      </div>
-      <div class="modal-footer">
-        <button id="btn-guardar-lead-estado" class="btn btn-success btn-sm"><i class="fas fa-save mr-1"></i>Guardar Estado</button>
-        <button type="button" class="btn btn-sm btn-light" data-dismiss="modal">Cerrar</button>
-      </div>
-    </div></div>
-  </div>
-
-  <footer class="main-footer text-sm"><strong>OCA</strong> &copy; 2025</footer>
-</div>
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/4.6.2/js/bootstrap.bundle.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/admin-lte/3.2.0/js/adminlte.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.all.min.js"></script>
-<script src="js/config.js"></script>
-<script src="js/theme.js"></script>
-<script src="js/sidebar.js"></script>
-<script src="js/tickets-leads.js"></script>
-<script>
-// Contadores de estados de leads
-document.addEventListener('DOMContentLoaded', async () => {
-  try {
-    const data = await apiFetch('/admin/leads') || [];
-    const count = (estado) => data.filter(l => l.estado === estado).length;
-    document.getElementById('count-nuevo').textContent      = count('Nuevo');
-    document.getElementById('count-contactado').textContent = count('Contactado');
-    document.getElementById('count-calificado').textContent = count('Calificado');
-    document.getElementById('count-convertido').textContent = count('Convertido');
-  } catch(_) {}
-});
-</script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/4.6.2/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/admin-lte/3.2.0/js/adminlte.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.all.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/sidebar.js"></script>
+  <script src="js/tickets-leads.js"></script>
+  <script>
+    // Contadores de estados de leads
+    document.addEventListener('DOMContentLoaded', async () => {
+      try {
+        const data = await apiFetch('/admin/leads') || [];
+        const count = (estado) => data.filter(l => l.estado === estado).length;
+        document.getElementById('count-nuevo').textContent = count('Nuevo');
+        document.getElementById('count-contactado').textContent = count('Contactado');
+        document.getElementById('count-calificado').textContent = count('Calificado');
+        document.getElementById('count-convertido').textContent = count('Convertido');
+      } catch (_) { }
+    });
+  </script>
 </body>
+
 </html>
